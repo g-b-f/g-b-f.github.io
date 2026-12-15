@@ -1,22 +1,114 @@
+/* Original dark palette: replace the shared color roles below to restore it.
 :root {
-    --text:white;
-    --text-grey: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+  --text: white;
+  --text-grey: #9ca3af;
+  --text-h: #f3f4f6;
+  --bg: #16171d;
+  --main-bg: #465297;
+  --border: #2e303a;
+  --code-bg: #1f2028;
+  --accent: #c084fc;
+  --accent-bg: color-mix(in srgb, var(--accent) 15%, transparent);
+  --accent-border: color-mix(in srgb, var(--accent) 50%, transparent);
+  --nav-bg: #242424;
+  --social-bg: rgba(47, 48, 58, 0.5);
+  --footer-bg: #101116;
+  --table-stripe-bg: #1b1c23;
+  --shadow:
+    rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary-dark: color-mix(in srgb, var(--accent) 90%, black);
+  --ifm-color-primary-darker: color-mix(in srgb, var(--accent) 85%, black);
+  --ifm-color-primary-darkest: color-mix(in srgb, var(--accent) 70%, black);
+  --ifm-color-primary-light: color-mix(in srgb, var(--accent) 85%, white);
+  --ifm-color-primary-lighter: color-mix(in srgb, var(--accent) 75%, white);
+  --ifm-color-primary-lightest: color-mix(in srgb, var(--accent) 50%, white);
+  --ifm-button-border-color: transparent;
+}
+*/
+
+:root {
+  --red: #f00; /* for debugging */
+
+  /* HEX column: https://github.com/morhetz/gruvbox-contrib/blob/master/color.table */
+  --gruvbox-dark0-hard: #1d2021;
+  --gruvbox-dark0: #282828;
+  --gruvbox-dark0-soft: #32302f;
+  --gruvbox-dark1: #3c3836;
+  --gruvbox-dark2: #504945;
+  --gruvbox-dark3: #665c54;
+  --gruvbox-dark4: #7c6f64;
+
+  --gruvbox-gray-245: #928374;
+  --gruvbox-gray-244: var(--gruvbox-gray-245);
+
+  --gruvbox-light0-hard: #f9f5d7;
+  --gruvbox-light0: #fbf1c7;
+  --gruvbox-light0-soft: #f2e5bc;
+  --gruvbox-light1: #ebdbb2;
+  --gruvbox-light2: #d5c4a1;
+  --gruvbox-light3: #bdae93;
+  --gruvbox-light4: #a89984;
+
+  --gruvbox-bright-red: #fb4934;
+  --gruvbox-bright-green: #b8bb26;
+  --gruvbox-bright-yellow: #fabd2f;
+  --gruvbox-bright-blue: #83a598;
+  --gruvbox-bright-purple: #d3869b;
+  --gruvbox-bright-aqua: #8ec07c;
+  --gruvbox-bright-orange: #fe8019;
+
+  --gruvbox-neutral-red: #cc241d;
+  --gruvbox-neutral-green: #98971a;
+  --gruvbox-neutral-yellow: #d79921;
+  --gruvbox-neutral-blue: #458588;
+  --gruvbox-neutral-purple: #b16286;
+  --gruvbox-neutral-aqua: #689d6a;
+  --gruvbox-neutral-orange: #d65d0e;
+
+  --gruvbox-faded-red: #9d0006;
+  --gruvbox-faded-green: #79740e;
+  --gruvbox-faded-yellow: #b57614;
+  --gruvbox-faded-blue: #076678;
+  --gruvbox-faded-purple: #8f3f71;
+  --gruvbox-faded-aqua: #427b58;
+  --gruvbox-faded-orange: #af3a03;
+}
+
+:root {
+  --accent-bright: var(--gruvbox-bright-aqua);
+  --accent-border: var(--gruvbox-faded-aqua);
+  --accent: var(--gruvbox-neutral-aqua);
+  --accent-bg: var(--gruvbox-dark2);
+
+  --text: var(--gruvbox-light0);
+  --text-grey: var(--gruvbox-light1);
+  --text-h: var(--gruvbox-light0-hard);
+
+  --bg: var(--gruvbox-dark0);
+  --main-bg: var(--gruvbox-dark0-soft);
+
+  --border: var(--gruvbox-dark4);
+  --code-bg: var(--gruvbox-dark0-hard);
+  --nav-bg: var(--gruvbox-dark1);
+  --social-bg: var(--gruvbox-dark1);
+  --footer-bg: var(--gruvbox-dark0-hard);
+  --table-stripe-bg: var(--gruvbox-dark1);
+  --shadow: 0 10px 15px -3px var(--gruvbox-dark0-hard);
 
   --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
   --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
+  --body-size: clamp(16px, 1.5vw, 20px);
+  --body-leading: 1.45;
+  --title-size: 56px;
+  --heading-weight: 500;
+  --site-width: 1126px;
+  --page-gutter: 1.5rem;
 
-  font: 18px/145% var(--sans);
+  font: var(--body-size)/var(--body-leading) var(--sans);
   letter-spacing: 0.18px;
   color-scheme: light dark;
   color: var(--text);
@@ -25,8 +117,6 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-
-  font-size: clamp(16px, 1.5vw, 20px);
 }
 
 :root {
@@ -68,31 +158,24 @@
     }
 } */
 
-#root {
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  /* border-inline: 1px solid var(--border); */
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
-}
-
 body {
   margin: 0;
+}
+
+#root > main,
+.blog-wrapper .theme-layout-main {
+  background-color: var(--main-bg);
 }
 
 h1,
 h2 {
   font-family: var(--heading);
-  font-weight: 500;
+  font-weight: var(--heading-weight);
   color: var(--text-h);
 }
 
 h1 {
-  font-size: 56px;
+  font-size: var(--title-size);
   line-height: normal;
   letter-spacing: -1.68px;
   margin: 32px 0;
@@ -103,21 +186,142 @@ h2 {
   letter-spacing: -0.24px;
   margin: 0 0 8px;
 }
-p {
-  margin: 0;
-}
 
-code,
-.counter {
+code {
   font-family: var(--mono);
   display: inline-flex;
   border-radius: 4px;
   color: var(--text-h);
-}
-
-code {
   font-size: 15px;
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
+}
+
+.nav-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(0.5rem, var(--vw-squared), 2rem);
+  max-width: var(--site-width);
+  margin-inline: auto;
+  padding: var(--page-gutter);
+  background: var(--nav-bg);
+  border-bottom: 1px solid var(--accent-border);
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.nav-container .nav-button {
+  padding: clamp(5px, 1vh, 10px) clamp(10px, 1vw, 16px);
+  border: 0.1rem solid var(--accent-bg);
+  border-radius: 5px;
+  color: var(--accent-bright);
+  background: var(--accent-bg);
+  font: 500 1rem/normal var(--sans);
+  text-decoration: none;
+  transition: border-color 0.3s;
+}
+
+.nav-container .nav-button:hover {
+  border-color: var(--accent-border);
+}
+
+.nav-container .nav-button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ============================================================
+   Docusaurus (blog) theme.
+   Maps the SPA palette (defined in the :root above) onto
+   Docusaurus's ifm-* variables so the blog matches the SPA.
+   Inert in the SPA: the SPA never sets a [data-theme] attribute.
+   ============================================================ */
+[data-theme='dark'] {
+  --ifm-color-primary: var(--accent);
+  --ifm-color-primary-dark: var(--gruvbox-neutral-yellow);
+  --ifm-color-primary-darker: var(--gruvbox-faded-yellow);
+  --ifm-color-primary-darkest: var(--gruvbox-faded-yellow);
+  --ifm-color-primary-light: var(--gruvbox-light1);
+  --ifm-color-primary-lighter: var(--gruvbox-light0);
+  --ifm-color-primary-lightest: var(--gruvbox-light0-hard);
+
+  --ifm-background-color: var(--bg);
+  --ifm-background-surface-color: var(--bg);
+  --ifm-font-color-base: var(--text);
+  --ifm-heading-color: var(--text-h);
+  --ifm-h1-color: var(--text-h);
+  --ifm-h2-color: var(--text-h);
+  --ifm-h3-color: var(--text-h);
+
+  --ifm-font-family-base: var(--sans);
+  --ifm-font-family-monospace: var(--mono);
+  --ifm-font-size-base: var(--body-size);
+  --ifm-line-height-base: var(--body-leading);
+  --ifm-heading-font-family: var(--heading);
+  --ifm-heading-font-weight: var(--heading-weight);
+  --ifm-container-width: var(--site-width);
+  --ifm-container-width-xl: var(--site-width);
+  --ifm-spacing-horizontal: var(--page-gutter);
+  --ifm-letter-spacing: 0.18px;
+
+  --ifm-navbar-background-color: var(--nav-bg);
+  --ifm-navbar-link-color: var(--text);
+  --ifm-navbar-link-hover-color: var(--accent);
+  --ifm-navbar-link-hover-background-color: var(--accent-bg);
+  --ifm-navbar-shadow: 0 1px 0 var(--accent-border);
+
+  --ifm-toc-border-color: var(--border);
+  --ifm-toc-link-color: var(--text-grey);
+  --ifm-toc-link-color--hover: var(--accent);
+
+  --ifm-card-background-color: var(--bg);
+  --ifm-card-border-radius: 8px;
+  --ifm-card-highlight-color: var(--accent-border);
+
+  --ifm-code-background: var(--code-bg);
+  --ifm-code-border-radius: 4px;
+  --ifm-pre-background: var(--code-bg);
+  --ifm-pre-border-radius: 8px;
+
+  --ifm-footer-background-color: var(--footer-bg);
+  --ifm-footer-color: var(--text-grey);
+  --ifm-footer-link-color: var(--text);
+  --ifm-footer-link-hover-color: var(--accent);
+  --ifm-footer-title-color: var(--text-h);
+
+  --ifm-breadcrumb-border-color: var(--border);
+  --ifm-breadcrumb-color: var(--text-grey);
+  --ifm-breadcrumb-item-color--disabled: var(--text-grey);
+  --ifm-breadcrumb-item-color--active: var(--text);
+
+  --ifm-menu-color: var(--text-grey);
+  --ifm-menu-color-active: var(--text);
+  --ifm-menu-color-background-active: var(--accent-bg);
+  --ifm-menu-link-subtitle-color: var(--text-grey);
+
+  --ifm-button-background: var(--accent-bg);
+  --ifm-button-border-color: var(--accent-bg);
+  --ifm-button-color: var(--accent);
+  --ifm-button-hover-background: var(--accent-bg);
+  --ifm-button-hover-border-color: var(--accent-border);
+  --ifm-button-hover-color: var(--accent);
+
+  --ifm-link-color: var(--accent);
+  --ifm-link-hover-color: var(--ifm-color-primary-lighter);
+
+  --ifm-alert-border-radius: 8px;
+  --ifm-table-border-color: var(--border);
+  --ifm-table-row-background: var(--bg);
+  --ifm-table-row-background-odd: var(--table-stripe-bg);
+  --ifm-table-row-background-hover: var(--accent-bg);
+
+  --ifm-hero-background-color: var(--bg);
+  --ifm-hero-alternate-background-color: var(--footer-bg);
+
+  --ifm-blog-container-background: var(--bg);
+  --ifm-blog-post-link-background: var(--accent-bg);
+  --ifm-blog-post-link-hover-background: var(--accent-bg);
 }

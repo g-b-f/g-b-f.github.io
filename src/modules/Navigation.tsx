@@ -1,21 +1,13 @@
 import { lazy } from 'react';
+import type { ComponentType } from 'react';
+import { siteNavigation } from './siteNavigation';
 
-const pages = import.meta.glob('../pages/*.tsx');
-const lazyLoad = (name: string) => lazy(pages[`../pages/${name}.tsx`] as any);
+const pages = import.meta.glob<{ default: ComponentType }>('../pages/*.tsx');
+const lazyLoad = (name: string) => lazy(pages[`../pages/${name}.tsx`]);
 
-type RouteType = {
-  path: string;
-  label: string;
-  component: React.ComponentType;
-  showInNav?: boolean;
-};
-
-const routes: RouteType[] = [
-  { path: "/", label: "Home", component: lazyLoad("Portfolio") },
-  { path: "/contact", label: "Contact", component: lazyLoad("Contact") },
-  { path: "/london", label: "Boroughs Picker", component: lazyLoad("LondonBoroughs")},
-  // { path: "/portfolio", label: "Portfolio", component: lazyLoad("Portfolio"), showInNav: false },
-  { path: "/solver", label: "Wordiply Solver", component: lazyLoad("WordiplySolver")},
-];
+const routes = siteNavigation.map((link) => ({
+  ...link,
+  component: link.page ? lazyLoad(link.page) : undefined,
+}));
 
 export default routes

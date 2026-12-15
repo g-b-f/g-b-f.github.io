@@ -1,0 +1,46 @@
+/* Docusaurus needs .navbar for its table of contents, but its fixed height clips wrapping links. */
+.nav-container.navbar {
+  height: auto;
+  padding: var(--page-gutter);
+  box-shadow: none;
+}
+
+.blog-wrapper .theme-layout-main {
+  width: 100%;
+  max-width: var(--site-width);
+  margin-inline: auto;
+}
+
+.blog-list-page .theme-layout-main main {
+  max-width: min(100%, 72ch);
+  margin-inline: auto;
+}
+
+.blog-wrapper article > header :is(h1, h2) {
+  color: var(--accent);
+  font-size: clamp(2rem, 6vw, var(--title-size));
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+
+.blog-wrapper article > header :has(> time) {
+  color: var(--text-grey);
+}
+
+.blog-list-page article.margin-bottom--xl {
+  margin-bottom: var(--page-gutter) !important;
+}
+
+.blog-list-page article > footer.docusaurus-mt-lg {
+  margin-top: 1rem;
+}
+
+.blog-list-page article + article {
+  border-top: 1px solid var(--border);
+  padding-top: var(--page-gutter);
+}
+
+.blog-wrapper .markdown p {
+  margin: 0.5rem 0 1rem;
+}

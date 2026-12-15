@@ -4,6 +4,10 @@ Hosted here: https://g-b-f.github.io/
 
 More to come!
 
+<!-- Run `npm run dev:all` and open `http://localhost:5173` to preview the main site and the blog together.
+
+Edit [`src/index.css`](./src/index.css) to change the palette, typography, and navigation styling on both sites. Both menus use [`siteNavigation.ts`](./src/modules/siteNavigation.ts); blog-only post layout lives in [`custom.css`](./blog/src/css/custom.css). -->
+
 
 <!-- # React + TypeScript + Vite
 
