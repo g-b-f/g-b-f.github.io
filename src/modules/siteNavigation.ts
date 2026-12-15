@@ -5,7 +5,7 @@ type SiteLink = { path: string; label: string } & (
 export const siteNavigation: SiteLink[] = [
   { path: '/', label: 'Home', page: 'Portfolio' },
   { path: '/contact', label: 'Contact', page: 'Contact' },
-  { path: '/blog/', label: 'Blog', direct: true },
+  // { path: '/blog/', label: 'Blog', direct: true },
   { path: '/london', label: 'Boroughs Picker', page: 'LondonBoroughs' },
   { path: '/solver', label: 'Wordiply Solver', page: 'WordiplySolver' },
 ];
