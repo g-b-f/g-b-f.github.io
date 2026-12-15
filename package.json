@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:blog": "npm --prefix blog run start",
     "dev:all": "concurrently -n spa,blog -c blue,magenta \"npm run dev\" \"npm --prefix blog run start\"",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
