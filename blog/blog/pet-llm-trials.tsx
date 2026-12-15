@@ -1,5 +1,7 @@
 import type { ReactNode } from 'react';
 
+const sig_figs = 4;
+
 export interface Trial {
   trial: number;
   seed: number;
@@ -21,7 +23,7 @@ export const trialData: Trial[] = [
 ];
 
 function formatSigFigs(value: number, sigFigs: number): string {
-  return value.toPrecision(sigFigs);
+  return value.toFixed(sigFigs);
 }
 
 interface Column {
@@ -29,7 +31,6 @@ interface Column {
   label: string;
   sigFigs?: number;
 }
-const sig_figs = 5;
 
 const columns: Column[] = [
   { key: 'trial', label: 'Trial' },

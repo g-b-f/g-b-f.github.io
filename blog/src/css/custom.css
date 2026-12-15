@@ -5,6 +5,17 @@
   box-shadow: none;
 }
 
+table,
+table thead,
+table tbody,
+table tr,
+table th,
+table td {
+  text-align: center;
+  border: none;
+}
+
+
 aside.col--3 {  /* left column */
   padding: 0;
   padding-left: 1.5rem;
