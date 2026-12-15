@@ -47,7 +47,7 @@ if self.target_out_of_bounds(action):
     self.report.out_of_bounds_attempts +=1
 
     if self.current_oob_count >= self.MAX_OOB_COUNT:
-        logger.info("attempted out-of-bounds too much, clearing memory")
+        logger.info("attempted OOB too much, clearing memory")
         self._fallback()
         self.memory.clear()
         self.current_oob_count = 0
