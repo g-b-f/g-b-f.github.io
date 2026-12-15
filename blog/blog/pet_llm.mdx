@@ -9,6 +9,9 @@ date: 2026-09-30
 
 <!-- truncate -->
 
+After messing around with the [Google AI edge gallery](https://developers.google.com/edge/apps#gallery), I became interested in local LLMs. 
+I wanted to 
+
 <!--
     TODO:
     * get data for no OOB memory injection
@@ -60,8 +63,8 @@ I then attempted different messages, to see if being more explicit was useful
 | Message | Minimum number of oob attempts |
 | ------- | ------------------------------ |
 | You can't leave the tank! | 38 |
-| You can't leave the tank! Try a coordinate inside ({}, {}). | 24 |
-| You can't leave the tank! Ensure x coordinate is between 0 and {}, and y coordinate is between 0 and {}.| 28 |
+| You can't leave the tank! Try a coordinate inside (\*, \*). | 24 |
+| You can't leave the tank! Ensure x coordinate is between 0 and \*, and y coordinate is between 0 and \*.| 28 |
 | (no message) | 43 |
 
 As seen, the best message is explicit about coordinates without being excessive.
