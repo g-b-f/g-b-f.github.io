@@ -147,7 +147,7 @@ section.image-text {
     .intro .languages {
         display: flex;
         justify-self: center;
-        margin: 0 5rem;
+        padding-top: 1rem;
     }
     .intro .description p {
         margin: -1rem -3rem 1rem;
@@ -163,6 +163,7 @@ section.image-text {
     }
     .intro .languages * {
         max-width: 50vw;
+        padding: 0rem;
     }
     .intro .languages progress {
         margin-left: 0.3rem;
