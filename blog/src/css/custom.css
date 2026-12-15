@@ -17,15 +17,12 @@
 }
 
 .blog-wrapper article > header :is(h1, h2) {
-  color: var(--text-h);
+  color: var(--accent);
   font-size: clamp(2rem, 6vw, var(--title-size));
   line-height: 1.1;
   letter-spacing: -0.03em;
 }
 
-.blog-list-page article > header h2 a:not(:hover, :focus-visible) {
-  color: inherit;
-}
 
 .blog-wrapper article > header :has(> time) {
   color: var(--text-grey);

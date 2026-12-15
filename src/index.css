@@ -30,6 +30,8 @@
 */
 
 :root {
+  --red: #f00; /* for debugging */
+
   /* HEX column: https://github.com/morhetz/gruvbox-contrib/blob/master/color.table */
   --gruvbox-dark0-hard: #1d2021;
   --gruvbox-dark0: #282828;
@@ -73,7 +75,6 @@
   --gruvbox-faded-purple: #8f3f71;
   --gruvbox-faded-aqua: #427b58;
   --gruvbox-faded-orange: #af3a03;
-  --red: #f00
 }
 
 :root {
