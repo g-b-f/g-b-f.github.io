@@ -1,12 +1,43 @@
-/**
- * Blog-specific CSS (Docusaurus).
- *
- * The bulk of the theme — design tokens, base typography, and the ifm-*
- * variable mapping — lives in the shared SPA stylesheet (src/index.css),
- * which is loaded before this file. Only blog-specific tweaks belong here.
- */
+/* Docusaurus needs .navbar for its table of contents, but its fixed height clips wrapping links. */
+.nav-container.navbar {
+  height: auto;
+  padding: var(--page-gutter);
+  box-shadow: none;
+}
 
-/* The SPA resets paragraph margins under #root; give blog prose some spacing. */
-.markdown p {
-  margin: 0.5rem 0;
+.blog-list-page .theme-layout-main main {
+  max-width: min(100%, 72ch);
+  margin-inline: auto;
+}
+
+.blog-wrapper article > header :is(h1, h2) {
+  color: var(--text-h);
+  font-size: clamp(2rem, 6vw, var(--title-size));
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.blog-list-page article > header h2 a:not(:hover, :focus-visible) {
+  color: inherit;
+}
+
+.blog-wrapper article > header :has(> time) {
+  color: var(--text-grey);
+}
+
+.blog-list-page article.margin-bottom--xl {
+  margin-bottom: var(--page-gutter) !important;
+}
+
+.blog-list-page article > footer.docusaurus-mt-lg {
+  margin-top: 1rem;
+}
+
+.blog-list-page article + article {
+  border-top: 1px solid var(--border);
+  padding-top: var(--page-gutter);
+}
+
+.blog-wrapper .markdown p {
+  margin: 0.5rem 0 1rem;
 }
