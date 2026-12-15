@@ -73,19 +73,24 @@
   --gruvbox-faded-purple: #8f3f71;
   --gruvbox-faded-aqua: #427b58;
   --gruvbox-faded-orange: #af3a03;
+  --red: #f00
 }
 
 :root {
+  --accent-bright: var(--gruvbox-bright-aqua);
+  --accent-border: var(--gruvbox-faded-aqua);
+  --accent: var(--gruvbox-neutral-aqua);
+  --accent-bg: var(--gruvbox-dark2);
+
   --text: var(--gruvbox-light0);
   --text-grey: var(--gruvbox-light1);
   --text-h: var(--gruvbox-light0-hard);
+
   --bg: var(--gruvbox-dark0);
   --main-bg: var(--gruvbox-dark0-soft);
-  --border: var(--gruvbox-gray-245);
+
+  --border: var(--gruvbox-dark4);
   --code-bg: var(--gruvbox-dark0-hard);
-  --accent: var(--gruvbox-bright-yellow);
-  --accent-bg: var(--gruvbox-dark2);
-  --accent-border: var(--gruvbox-neutral-yellow);
   --nav-bg: var(--gruvbox-dark1);
   --social-bg: var(--gruvbox-dark1);
   --footer-bg: var(--gruvbox-dark0-hard);
@@ -211,7 +216,7 @@ code {
   padding: clamp(5px, 1vh, 10px) clamp(10px, 1vw, 16px);
   border: 0.1rem solid var(--accent-bg);
   border-radius: 5px;
-  color: var(--accent);
+  color: var(--accent-bright);
   background: var(--accent-bg);
   font: 500 1rem/normal var(--sans);
   text-decoration: none;
