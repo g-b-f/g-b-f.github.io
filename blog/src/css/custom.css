@@ -5,6 +5,12 @@
   box-shadow: none;
 }
 
+.blog-wrapper .theme-layout-main {
+  width: 100%;
+  max-width: var(--site-width);
+  margin-inline: auto;
+}
+
 .blog-list-page .theme-layout-main main {
   max-width: min(100%, 72ch);
   margin-inline: auto;
