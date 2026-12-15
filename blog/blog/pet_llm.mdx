@@ -3,13 +3,16 @@ title: Creating A Pet LLM
 date: 2026-09-30
 ---
 
+import { TrialTable } from './pet-llm-trials';
+
 # Creating A Pet LLM
 
 *In which Gabriel learns black box optimisation is pretty difficult, actually*
 
 <!-- truncate -->
 
-After messing around with the [Google AI edge gallery](https://developers.google.com/edge/apps#gallery), I became interested in local LLMs. 
+After messing around with the [Google AI edge gallery](https://developers.google.com/edge/apps#gallery),
+I became interested in local LLMs. 
 I wanted to 
 
 <!--
@@ -77,13 +80,8 @@ With the out of bounds message optimised, at least for now, I turned my attentio
 - `kaetemi/Llama-3.2-3B-Q4_0-GGUF`
     - pretty good
 
-| Trial | Seed | Context Size | Temperature | Frequency Penalty | Presence Penalty | Repeat Penalty | Min P | Comment |
-| ----- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 187   | 0 | 2048 | 1.8833118219595364 | 2.3055297123410234 | 1.490520200584878 | 0.7831641844564082 | 0.05 | good |
-| 183   | 0 | 2048 | 1.9604443514736345 | 1.7236074544269426 | 0.7375280022674281 | 0.8474958097025505 | 0.05 | good |
-| 177   | 0 | 2048 | 2.2166852443729677 | 1.3003303705353784 | 1.1550525966716474 | 2.1483214552656524 | 0.05 | decent |
-| 179   | 0 | 2048 | 1.9111276613240837 | 2.4500329837767674 | 0.42037076341613633 | 1.0612204484652779 | 0.05 | decent |
-| 184   | 1 | 2048 | 1.561400735914138 | 2.2252659604536875 | 1.5998639766598526 | 0.22185606073265218 | 0.05 | made it crazy |
+
+<TrialTable />
 
 Gemma
 
